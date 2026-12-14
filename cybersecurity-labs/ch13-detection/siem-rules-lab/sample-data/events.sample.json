@@ -1,0 +1,28 @@
+{
+  "Events": [
+    {
+      "EventName": "GetAccountPasswordPolicy",
+      "CloudTrailEvent": "{\"eventTime\": \"2026-01-05T09:00:12Z\", \"eventName\": \"GetAccountPasswordPolicy\", \"sourceIPAddress\": \"203.0.113.10\", \"userIdentity\": {\"arn\": \"arn:aws:sts::123456789012:assumed-role/ExampleScannerRole/scan\"}}"
+    },
+    {
+      "EventName": "ListAccountAliases",
+      "CloudTrailEvent": "{\"eventTime\": \"2026-01-05T09:00:12Z\", \"eventName\": \"ListAccountAliases\", \"sourceIPAddress\": \"203.0.113.10\", \"userIdentity\": {\"arn\": \"arn:aws:sts::123456789012:assumed-role/ExampleScannerRole/scan\"}}"
+    },
+    {
+      "EventName": "GetAccountProperties",
+      "CloudTrailEvent": "{\"eventTime\": \"2026-01-05T09:00:12Z\", \"eventName\": \"GetAccountProperties\", \"sourceIPAddress\": \"203.0.113.10\", \"userIdentity\": {\"arn\": \"arn:aws:sts::123456789012:assumed-role/ExampleScannerRole/scan\"}}"
+    },
+    {
+      "EventName": "ListRoles",
+      "CloudTrailEvent": "{\"eventTime\": \"2026-01-05T06:30:00Z\", \"eventName\": \"ListRoles\", \"sourceIPAddress\": \"198.51.100.7\", \"userIdentity\": {\"arn\": \"arn:aws:sts::123456789012:assumed-role/ExampleAutoscalerRole/session\"}}"
+    },
+    {
+      "EventName": "ListRoles",
+      "CloudTrailEvent": "{\"eventTime\": \"2026-01-05T11:30:00Z\", \"eventName\": \"ListRoles\", \"sourceIPAddress\": \"198.51.100.7\", \"userIdentity\": {\"arn\": \"arn:aws:sts::123456789012:assumed-role/ExampleAutoscalerRole/session\"}}"
+    },
+    {
+      "EventName": "ListUsers",
+      "CloudTrailEvent": "{\"eventTime\": \"2026-01-05T08:15:40Z\", \"eventName\": \"ListUsers\", \"sourceIPAddress\": \"192.0.2.44\", \"userIdentity\": {\"arn\": \"arn:aws:sts::123456789012:assumed-role/ExampleAdminRole/alice\"}}"
+    }
+  ]
+}
