@@ -73,6 +73,10 @@ Open an issue at https://github.com/aazizk/cybersecurity-labs/issues and include
 - the exact command you ran,
 - the exact output or error, copied as text.
 
+## Contact
+
+Issues are best for bugs, because the answer helps the next reader. For anything else, email khan.abdulaziz+book@gmail.com.
+
 ## License
 
 The code in this repository is released under the MIT License (see `LICENSE`). The text of the book is not covered by this license.
