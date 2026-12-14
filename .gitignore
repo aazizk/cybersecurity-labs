@@ -1,0 +1,21 @@
+# Python / Flask
+venv/
+__pycache__/
+*.pyc
+
+# Files the labs create while you work
+work/
+jar.txt
+*.jar
+victim.jar
+*.pcap
+key.pem
+cert.pem
+words.tmp
+.bucket-name
+sgs.json
+events.json
+auth-evidence.log
+working-copy.log
+custody.log
+evidence.sha256
