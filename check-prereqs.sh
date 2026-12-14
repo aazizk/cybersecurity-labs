@@ -1,5 +1,11 @@
 #!/usr/bin/env bash
 # Shows which tools you have and which chapters need the missing ones.
+
+# These scripts must be RUN (./check-prereqs.sh), not sourced (. ./check-prereqs.sh or source check-prereqs.sh).
+if [ "${BASH_SOURCE[0]}" != "$0" ]; then
+  echo "Run this script, do not source it:  ./check-prereqs.sh" >&2
+  return 1 2>/dev/null || exit 1
+fi
 cd "$(dirname "$0")"
 
 check() {  # tool  chapters

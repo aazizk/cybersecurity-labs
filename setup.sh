@@ -1,5 +1,11 @@
 #!/usr/bin/env bash
 # Creates ./venv and installs Flask. The Flask labs in chapters 5 to 8 share this one environment.
+
+# These scripts must be RUN (./setup.sh), not sourced (. ./setup.sh or source setup.sh).
+if [ "${BASH_SOURCE[0]}" != "$0" ]; then
+  echo "Run this script, do not source it:  ./setup.sh" >&2
+  return 1 2>/dev/null || exit 1
+fi
 set -euo pipefail
 cd "$(dirname "$0")"
 

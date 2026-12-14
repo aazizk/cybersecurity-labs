@@ -13,6 +13,20 @@ find . -name '*.sh' -exec chmod +x {} +
 
 You can also run any script as `bash ./lab.sh start`.
 
+## `$'\r': command not found`, or "syntax error" on a line that looks correct
+
+The script has Windows line endings (CRLF). Check with `file check-prereqs.sh`. Fix all scripts:
+
+```bash
+find . -name '*.sh' -exec sed -i 's/\r$//' {} +
+```
+
+The repository's `.gitattributes` file keeps Linux line endings on new clones. Files copied through Windows by hand can still pick up CRLF.
+
+## `dirname: invalid option -- 'b'` or "Run this script, do not source it"
+
+You ran the script with `. ./script.sh` or `source script.sh`. Run it directly instead: `./script.sh`.
+
 ## Python: "ensurepip is not available" or "No module named venv"
 
 ```bash

@@ -16,6 +16,7 @@ Every "Try it yourself" lab in the book has a folder here, organised by chapter.
 ## Quick start
 
 ```bash
+sudo apt update && sudo apt install -y nmap gobuster nikto tcpdump whois dnsutils jq python3-venv   # Ubuntu, Debian, WSL 2 (Docker and AWS CLI: see docs/PREREQUISITES.md)
 git clone https://github.com/aazizk/cybersecurity-labs.git
 cd cybersecurity-labs
 ./check-prereqs.sh      # shows which tools you have and which chapters need the missing ones

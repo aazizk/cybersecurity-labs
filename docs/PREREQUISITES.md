@@ -2,6 +2,14 @@
 
 Every command is written for **bash on Linux** or **WSL 2 on Windows**. Run `./check-prereqs.sh` from the repository root to see what you already have.
 
+**One line for everything except Docker and the AWS CLI** (Ubuntu, Debian or WSL):
+
+```bash
+sudo apt update && sudo apt install -y nmap gobuster nikto tcpdump whois dnsutils jq python3-venv
+```
+
+Or install tools one at a time:
+
 | Tool | Used in chapters | Install on Ubuntu, Debian or WSL |
 |---|---|---|
 | Python 3 and `python3-venv` | 5-8, 13, 14 | `sudo apt update && sudo apt install -y python3 python3-venv` |
