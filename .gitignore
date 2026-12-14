@@ -19,6 +19,3 @@ auth-evidence.log
 working-copy.log
 custody.log
 evidence.sha256
-
-# Backup copies made while editing
-*.bak*
