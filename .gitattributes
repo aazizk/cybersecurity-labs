@@ -1,6 +1,6 @@
 # Keep Unix line endings on every platform, so the scripts run in WSL/Linux even if the
 # repository was cloned or copied through Windows with core.autocrlf enabled.
-* text=auto eol=lf
+* text=auto
 *.sh text eol=lf
 *.py text eol=lf
 *.jq text eol=lf

@@ -61,6 +61,10 @@ Each lab folder follows one of three patterns. The chapter `README.md` says whic
 
 **Cleaning up.** Every lab ends with `./lab.sh cleanup` or tells you what to delete. Do not skip it: leftover containers hold ports, and leftover cookies change the results of later labs.
 
+## Videos
+
+A video course follows the book chapter by chapter, and each chapter's labs are run on screen from this repository. See `docs/VIDEOS.md` for the list of videos and the lab each chapter uses. The videos are on YouTube as the playlist [Cybersecurity from the Ground Up](https://www.youtube.com/playlist?list=PLdHZiz1jPvkw) and also as a Udemy course, *Cybersecurity from the Ground Up: Hands-On Labs*. The links are added in `docs/VIDEOS.md` as each one is published. The book and the labs work on their own without the videos.
+
 ## The code and the book
 
 The Python files are the same code as in the book. If you find a difference between a file here and the book, please open an issue so it can be fixed in both places.
